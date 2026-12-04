@@ -1,0 +1,8 @@
+/* URHEBER */
+Seite: samolabs.de
+Urheber: samoLabs, Jülich
+Kennung: SLW-ED84-614C
+Rechte: © 2026 samoLabs. Texte, Gestaltung, Quelltext und Bildmarken sind urheberrechtlich geschützt.
+
+/* SEITE */
+Gebaut von Hand, ohne Baukasten. Die Quelltexte wurden nicht für die Weitergabe geschrieben.

@@ -1,5 +1,7 @@
 (function(){
   'use strict';
+  // samoLabs Seitenwerk SLW-ED84-614C, Urheber samoLabs, Jülich
+  var SL7_WERK = 'SLW-ED84-614C';
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Einblenden aktivieren und nach kurzer Zeit sicherheitshalber alles zeigen,

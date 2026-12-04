@@ -51,8 +51,12 @@ def kopf(titel, beschreibung, datei, bereich):
     return """<!DOCTYPE html>
 <html lang="de">
 <head>
+<!-- samoLabs Seitenwerk · Kennung SLW-ED84-614C · Urheber samoLabs, Jülich · Kopie nachweisbar -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="samoLabs, Jülich">
+<meta name="copyright" content="© 2026 samoLabs. Alle Rechte vorbehalten.">
+<meta name="generator" content="samoLabs Seitenwerk 7 (SLW-ED84-614C)">
 <title>{titel} · samoLabs</title>
 <meta name="description" content="{beschreibung}">
 <link rel="canonical" href="{basis}/{datei}">

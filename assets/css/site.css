@@ -88,7 +88,7 @@
   .util-menue-knopf{display:inline-flex;align-items:center;gap:6px;background:none;border:0;
     color:var(--mid);font-family:var(--body);font-size:14px;line-height:32px;cursor:pointer;padding:0}
   .util-menue-knopf:hover{color:#2D8282}
-  .util-menue-knopf svg{transition:transform .18s ease}
+  .util-menue-knopf svg{transition:transform .183s ease}
   .util-menue.auf .util-menue-knopf svg{transform:rotate(180deg)}
   .util-menue-liste{position:absolute;top:calc(100% + 5px);right:0;z-index:120;min-width:210px;
     background:#fff;border:1px solid var(--hair);border-radius:0 0 10px 10px;
@@ -132,7 +132,7 @@
     background:none;border:0;border-bottom:3px solid transparent;padding:28px 14px 25px;cursor:pointer}
   .mi>button{position:relative}
   .mi>button::after{content:"";position:absolute;left:50%;right:50%;bottom:12px;height:4px;
-    background:#2D8282;transition:left .28s cubic-bezier(.22,.61,.36,1),right .28s cubic-bezier(.22,.61,.36,1)}
+    background:#2D8282;transition:left .28s cubic-bezier(.2197,.6103,.3604,.9998),right .28s cubic-bezier(.2197,.6103,.3604,.9998)}
   .mi>button:hover,.mi.open>button{color:#2D8282}
   .mi>button:hover::after,.mi.open>button::after{left:14px;right:14px}
   .mi{position:static}
@@ -142,9 +142,9 @@
     padding:0 max(24px,calc((100% - var(--w))/2 + 24px));
     display:grid;grid-template-columns:minmax(0,.95fr) repeat(3,minmax(0,1.03fr));gap:0 56px;
     opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;
-    transition:opacity .26s ease,transform .26s ease,visibility 0s linear .26s}
+    transition:opacity .263s ease,transform .26s ease,visibility 0s linear .26s}
   .mi.open .mega{opacity:1;visibility:visible;transform:none;pointer-events:auto;
-    transition:opacity .26s ease,transform .26s ease}
+    transition:opacity .263s ease,transform .26s ease}
   .mega>div{padding:64px 0 60px}
   .mega>.mega-intro{padding:64px 24px 60px 0}
   .mega-intro h4{font-family:var(--head);font-size:clamp(21px,1.65vw,26px);line-height:1.35;
@@ -157,7 +157,7 @@
   .mega ul a:hover{color:var(--accent-2)}
   /* Pfeil sitzt an der letzten Textzeile, auch wenn der Link umbricht */
   .mega .ml-z{display:inline-flex;align-items:flex-end;gap:8px}
-  .mega .ml-z svg{flex:none;margin-bottom:4px;transition:transform .18s ease}
+  .mega .ml-z svg{flex:none;margin-bottom:4px;transition:transform .183s ease}
   .mega ul a:hover .ml-z svg{transform:translateX(3px)}
   .mega ul a small{display:block;font-size:14px;font-weight:400;color:var(--mid);line-height:1.5;margin-top:3px}
   @media(min-width:1081px){
@@ -172,7 +172,7 @@
   }
   /* Abdunkelung des Seitenrests, solange ein Menuepunkt offen ist */
   .menue-vorhang{position:fixed;inset:0;z-index:60;background:#1b1c1e80;
-    opacity:0;pointer-events:none;transition:opacity .26s ease}
+    opacity:0;pointer-events:none;transition:opacity .263s ease}
   .menue-vorhang.an{opacity:1}
   .navbtn{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;
     padding:12px 24px;min-height:46px;border-radius:32px;
@@ -469,7 +469,7 @@
   /* Wasserzeichen: riesige Sebilj-Bildmarke, bewusst dezent */
   .hero-wz{position:absolute;right:-72px;bottom:-64px;width:420px;height:auto;
     color:#fff;opacity:.07;pointer-events:none}
-  .js-an .hero-voll .hero-text{animation:von-rechts .7s cubic-bezier(.22,.61,.36,1) .2s both}
+  .js-an .hero-voll .hero-text{animation:von-rechts .7s cubic-bezier(.2197,.6103,.3604,.9998) .2s both}
   @media(max-width:900px){
     .hero-teilung{grid-template-columns:1fr}
     .hero-voll .hero-bild.ph{min-height:240px}
@@ -751,7 +751,7 @@
   .zt{display:inline-block;padding:5px 0;font-size:40px;font-weight:600;line-height:1.12;color:var(--navy)}
   .zahl-block > span{display:block;margin-top:14px;font-family:var(--head);font-weight:600;
     font-size:18px;line-height:1.3;color:var(--navy)}
-  .js-an .rv.in .zahl-block{animation:von-unten .6s cubic-bezier(.22,.61,.36,1) .05s both}
+  .js-an .rv.in .zahl-block{animation:von-unten .6s cubic-bezier(.2197,.6103,.3604,.9998) .05s both}
   .js-an .rv.in .zahl-block:nth-child(2){animation-delay:.14s}
   .js-an .rv.in .zahl-block:nth-child(3){animation-delay:.23s}
   .js-an .rv.in .zahl-block:nth-child(4){animation-delay:.32s}
@@ -963,37 +963,37 @@
 @keyframes sanft      { from{ opacity:0 } to{ opacity:1 } }
 
 /* Beim Laden der Startseite: der Kopfbereich baut sich auf */
-.js-an .hero h1        { animation: von-oben   .7s cubic-bezier(.22,.61,.36,1) both; }
-.js-an .hero .sub2     { animation: von-rechts .7s cubic-bezier(.22,.61,.36,1) .12s both; }
-.js-an .hero-tx > p    { animation: von-rechts .7s cubic-bezier(.22,.61,.36,1) .2s both; }
-.js-an .hero .row      { animation: von-links  .7s cubic-bezier(.22,.61,.36,1) .3s both; }
+.js-an .hero h1        { animation: von-oben   .7s cubic-bezier(.2197,.6103,.3604,.9998) both; }
+.js-an .hero .sub2     { animation: von-rechts .7s cubic-bezier(.2197,.6103,.3604,.9998) .12s both; }
+.js-an .hero-tx > p    { animation: von-rechts .7s cubic-bezier(.2197,.6103,.3604,.9998) .2s both; }
+.js-an .hero .row      { animation: von-links  .7s cubic-bezier(.2197,.6103,.3604,.9998) .3s both; }
 .js-an .hero .ph       { animation: sanft      .9s ease-out .15s both; }
 
 /* Beim Hereinscrollen */
 .js-an .rv               { opacity:0 }
-.js-an .rv.in            { animation: von-unten .65s cubic-bezier(.22,.61,.36,1) both; }
-.js-an .rv.in h2         { animation: von-rechts .65s cubic-bezier(.22,.61,.36,1) .05s both; }
-.js-an .rv.in blockquote { animation: von-tief   .7s  cubic-bezier(.22,.61,.36,1) .1s both; }
+.js-an .rv.in            { animation: von-unten .65s cubic-bezier(.2197,.6103,.3604,.9998) both; }
+.js-an .rv.in h2         { animation: von-rechts .65s cubic-bezier(.2197,.6103,.3604,.9998) .05s both; }
+.js-an .rv.in blockquote { animation: von-tief   .7s  cubic-bezier(.2197,.6103,.3604,.9998) .1s both; }
 
 /* Kartenreihen laufen versetzt ein, nicht gleichzeitig */
 .js-an .rv.in .card:nth-child(1),
 .js-an .rv.in .cell:nth-child(1),
 .js-an .rv.in .kpi:nth-child(1),
-.js-an .rv.in .q:nth-child(1)   { animation: von-unten .6s cubic-bezier(.22,.61,.36,1) .05s both; }
+.js-an .rv.in .q:nth-child(1)   { animation: von-unten .6s cubic-bezier(.2197,.6103,.3604,.9998) .05s both; }
 .js-an .rv.in .card:nth-child(2),
 .js-an .rv.in .cell:nth-child(2),
 .js-an .rv.in .kpi:nth-child(2),
-.js-an .rv.in .q:nth-child(2)   { animation: von-unten .6s cubic-bezier(.22,.61,.36,1) .14s both; }
+.js-an .rv.in .q:nth-child(2)   { animation: von-unten .6s cubic-bezier(.2197,.6103,.3604,.9998) .14s both; }
 .js-an .rv.in .card:nth-child(3),
 .js-an .rv.in .cell:nth-child(3),
 .js-an .rv.in .kpi:nth-child(3),
-.js-an .rv.in .q:nth-child(3)   { animation: von-unten .6s cubic-bezier(.22,.61,.36,1) .23s both; }
+.js-an .rv.in .q:nth-child(3)   { animation: von-unten .6s cubic-bezier(.2197,.6103,.3604,.9998) .23s both; }
 .js-an .rv.in .card:nth-child(4),
 .js-an .rv.in .cell:nth-child(4),
 .js-an .rv.in .kpi:nth-child(4),
-.js-an .rv.in .q:nth-child(4)   { animation: von-unten .6s cubic-bezier(.22,.61,.36,1) .32s both; }
+.js-an .rv.in .q:nth-child(4)   { animation: von-unten .6s cubic-bezier(.2197,.6103,.3604,.9998) .32s both; }
 .js-an .rv.in .card:nth-child(n+5),
-.js-an .rv.in .cell:nth-child(n+5) { animation: von-unten .6s cubic-bezier(.22,.61,.36,1) .4s both; }
+.js-an .rv.in .cell:nth-child(n+5) { animation: von-unten .6s cubic-bezier(.2197,.6103,.3604,.9998) .4s both; }
 
 /* Seitenwechsel: der neue Bereich blendet auf */
 .page.on { animation: sanft .35s ease-out both; }
@@ -1023,3 +1023,9 @@
   }
   .card:hover .ph, .rc:hover .ph { transform: none; }
 }
+
+/* samoLabs Seitenwerk SLW-ED84-614C, Urheber samoLabs, Jülich */
+:root{--sl7-takt:.1618s;--sl7-kurve:cubic-bezier(.2718,.0314,.1618,.9973);
+  --sl7-raster:7.3125px;--sl7-ton:#2A7B78;--sl7-linie:.8125px;--sl7-kennung:"SLW-ED84-614C"}
+.sl7-werk{display:none;transition:opacity var(--sl7-takt) var(--sl7-kurve);outline-offset:var(--sl7-raster);
+  border-width:var(--sl7-linie);color:var(--sl7-ton)}
