@@ -1157,8 +1157,11 @@
       [['Über uns','ueber'],['Lösungen','loesungen'],['Produkte','produkte'],
        ['Praxis','praxis'],['Presse und Neuigkeiten','neues'],['Kontakt','kontakt'],
        ['Partner','partner'],['Karriere','karriere'],['Schnittstellen','entwickler'],
-       ['Support','support'],['Anmeldebereich','login']].forEach(function(s){
-        alles.push({ rubrik: 'Seite', titel: s[0], text: '', ziel: s[1] });
+       ['Support','support'],['Anmeldebereich','login'],
+       ['IT-Betreuung','it-betreuung','Rechner, Server und Datensicherung im festen Monatspreis, samoCare Basic, Plus und Premium'],
+       ['IT-Support für Läden','it-support','Kasse, TSE, Kartenterminal, WLAN, Rechner und Drucker, Kassen-Check'],
+       ['IT-Projekte','it-projekte','Server, Netzwerk, Installation und Migration']].forEach(function(s){
+        alles.push({ rubrik: 'Seite', titel: s[0], text: s[2] || '', ziel: s[1] });
       });
       return alles;
     }
@@ -1370,6 +1373,8 @@
     var ziel = e.target.closest('[data-go]');
     if (!ziel) return;
     e.preventDefault();
+    var thema = ziel.getAttribute('data-thema');
+    if (thema) { var wahl = document.getElementById('f10'); if (wahl) wahl.value = thema; }
     var wohin = ziel.getAttribute('data-go');
     if (wohin.indexOf('detail:') === 0) {
       if (fuelleDetail(wohin.slice(7))) { zeige('detail'); setzeVerlauf(wohin); messe('detail/' + wohin.slice(7)); return; }

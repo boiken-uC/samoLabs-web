@@ -781,7 +781,7 @@
 
   /* ── Footer ── */
   .foot{background:var(--navy);color:rgba(255,255,255,.64);padding:96px 0 26px;font-size:14.5px}
-  .foot-g{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr 1fr;gap:28px;margin-bottom:46px}
+  .foot-g{display:grid;grid-template-columns:1.5fr repeat(6,1fr);gap:28px;margin-bottom:46px}
   .foot h4{font-size:16px;font-weight:600;color:#fff;margin-bottom:15px;font-family:var(--body)}
   .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
   .foot a:hover{color:var(--mint)}
@@ -1029,3 +1029,21 @@
   --sl7-raster:7.3125px;--sl7-ton:#2A7B78;--sl7-linie:.8125px;--sl7-kennung:"SLW-ED84-614C"}
 .sl7-werk{display:none;transition:opacity var(--sl7-takt) var(--sl7-kurve);outline-offset:var(--sl7-raster);
   border-width:var(--sl7-linie);color:var(--sl7-ton)}
+
+/* IT-Service: Preisreihen und Merkzeilen */
+.ptab{border-top:2px solid var(--ink)}
+.ptab .zeile{display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--hair);font-size:16px;line-height:24px}
+.ptab .zeile b{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.ptab .zeile small{display:block;font-size:13.5px;line-height:20px;color:var(--mid)}
+.ptab3 .zeile{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr)}
+.ptab3 .zeile.kopf{font-size:14px;color:var(--mid);padding:10px 0}
+.ptab3 .zeile.kopf b{font-weight:600}
+.ptit{font-size:19px;margin:0 0 12px;color:var(--navy)}
+.cb .preis{font-size:22px;line-height:28px;font-weight:700;color:var(--navy);margin:2px 0 4px}
+.haken{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.haken li{position:relative;padding-left:26px;font-size:16px;line-height:25px;color:var(--ink)}
+.haken li::before{content:"";position:absolute;left:0;top:7px;width:13px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+@media(max-width:600px){
+  .ptab .zeile{font-size:15px;column-gap:14px}
+  .ptab3 .zeile{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);font-size:14px;line-height:21px}
+}

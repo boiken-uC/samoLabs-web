@@ -20,6 +20,12 @@ BASIS = 'https://samolabs.de'
 SEITEN = {
     'ueber':      ('ueber-uns.html', 'Über uns',
                    'Softwareentwicklung aus Jülich mit Wurzeln in Sarajevo. Wie aus Auftragsarbeit für Telekommunikationsanbieter eigene Branchensoftware wurde.'),
+    'it-betreuung': ('it-betreuung.html', 'IT-Betreuung',
+                   'Rechner, Server, Netzwerk und Datensicherung im festen Monatspreis, in den Stufen samoCare Basic, Plus und Premium. Mit festem Ansprechpartner.'),
+    'it-support': ('it-support.html', 'IT-Support für Läden',
+                   'Sie behalten Ihre Kasse, wir kümmern uns um Kasse und TSE, Kartenterminal, WLAN, Rechner und Drucker. Mit Kassen-Check zum Festpreis.'),
+    'it-projekte': ('it-projekte.html', 'IT-Projekte',
+                   'Server, Netzwerk, Installation und Migration für Kleinbetriebe, mit Kostenrahmen vorab und dokumentierter Übergabe.'),
     'loesungen':  ('loesungen.html', 'Lösungen',
                    'Software für Werkstatt und Handel, Gastronomie und Transport. Auftrag, Kasse, Kundenkontakt und Auswertung in einem System.'),
     'produkte':   ('produkte.html', 'Produkte',
@@ -106,7 +112,7 @@ def main():
 
     # ── Sitemap ──────────────────────────────────────────────────────────
     import datetime
-    heute = datetime.date.today().isoformat()
+    heute = os.environ.get('SITEMAP_DATUM') or datetime.date.today().isoformat()
     eintraege = ['  <url><loc>%s/</loc><lastmod>%s</lastmod><priority>1.0</priority></url>' % (BASIS, heute)]
     for bereich, (datei, titel, besch) in SEITEN.items():
         eintraege.append('  <url><loc>%s/%s</loc><lastmod>%s</lastmod><priority>0.8</priority></url>'
